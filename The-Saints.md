@@ -2,7 +2,7 @@
 
 {if right mouse click at (-2,+2) ‘I hope’ leave press space.
 
-     insert greenfoot image (IMG.0161) if ‘God’ ‘rccg’ ‘tithe’ when introduced to ‘Shelly’ ‘Lexy’ and ‘Abi’}
+     insert greenfoot image (IMG.0161) if ‘God’ ‘rccg’ ‘tithe’ when introduced to ‘Shelly’ ‘Lexy’ ‘Abi’ ‘Ese’ and ‘Abiba’ Last    name_Akindoju }
 
 
 [When introduced to ‘hospital’ introduce
