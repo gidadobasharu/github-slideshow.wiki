@@ -1,0 +1,1 @@
+KAden was always the one to try and back talk always cause distrust between the group and always grow very poor. Because when we suede the Land Rover it was to taunt the stress of being able to get to the townhouse in front of the Marta station in Milton. But thank God we did a full sweep right after we acknowledged the issue and it was indeed Kaden. 
