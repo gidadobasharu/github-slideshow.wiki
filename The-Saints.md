@@ -2,7 +2,7 @@
 
 {if right mouse click at (-20,+40) ‘I hope’ leave room for space.
 
-     insert greenfoot image (IMG.0288) if ‘God’ ‘rccg’ ‘tithe’ when introduced to ‘Shelly’ ‘Hanna’ ‘Lexy’ ‘Abi’ ‘Ese’ and ‘Abiba’ ‘Kaden’ ‘Alex’ ‘Bryce’ ‘Assa’ Last name_Akindoju }
+     insert greenfoot image (IMG.0288) if ‘God’ ‘rccg’ ‘tithe’ when introduced to ‘Shelly’ ‘Hanna’ ‘Kevwe’ ‘Lexy’ ‘Abi’ ‘Ese’ and ‘Abiba’ ‘Kaden’ ‘Alex’ ‘Bryce’ ‘Assa’ Last name_Akindoju }
 
 
 [When introduced to anything]
