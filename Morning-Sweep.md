@@ -4,7 +4,11 @@
 { When introduced to https/le-Combe.shopify.com 
 
   Insert greenfoot IMG.0165 at (-20,+40) 05:00am EST 
+  #!/bin/sh
 
+set -e
+
+bundle exec jekyll serve "$@"
 
 When introduced to IMG.0165 remove right mouse click }
 
