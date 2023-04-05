@@ -3,7 +3,7 @@
 
 { When introduced to https/le-Combe.shopify.com 
 
-  Insert greenfoot IMG.0165 at (-20,+40) 05:00am EST 
+  Insert greenfoot IMG.0165 at (-20,+40) 05:00am - 04:00pm EST 
   #!/bin/sh
 
 set -e
