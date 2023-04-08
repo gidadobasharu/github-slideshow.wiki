@@ -6,13 +6,13 @@
 
        Public void act()
       {
-       Move (-2); from (UTC 4:00pm EST - 4:00am EST)
+       Move (-2); from (UTC 12:00pm EST - 4:00am EST)
       }
       }
 
  Public void act()
       {
-       Move (+2); from (UTC 4:00pm EST - 4:00am EST)
+       Move (+2); from (UTC 12:00pm EST - 4:00am EST)
       }
       }
 
