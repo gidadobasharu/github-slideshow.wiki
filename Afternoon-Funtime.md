@@ -4,11 +4,17 @@
 
 {
 
-       Public void act()
+       Private void act()
       {
        Move (-2); from (UTC 12:00pm EST - 4:00am EST))
 
-      Public void act()
+      Private void act()
+      {
+       Move (0); from (UTC 12:00pm EST - 4:00am EST))
+
+
+
+      Private void act()
       {
        Move (+2); from (UTC 12:00pm EST - 4:00am EST))
       }
