@@ -13,18 +13,15 @@
     {
      RemoveTouching(Bryce.class);
     }
-    }
 {Public void lookForShelly()(
      If (isTouching(Shelly.class))
     {
      RemoveTouching(Shelly.class);
     }
-    }
 {Public void lookForAssa()(
      If (isTouching(Assa.class))
     {
      RemoveTouching(Assa.class);
-    }
     }
 {Public void lookForIMG.0304()(
      If (isTouching(IMG.0304.class))
