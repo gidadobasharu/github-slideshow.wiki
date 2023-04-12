@@ -28,5 +28,11 @@
     {
      RemoveTouching(IMG.0304.class);
     }
+
+{Public void lookForJohns()(
+     If (isTouching(Johns.class))
+    {
+     RemoveTouching(Johns.class);
+    }
     }
 
