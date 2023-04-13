@@ -34,5 +34,12 @@
     {
      RemoveTouching(Johns.class);
     }
+
+{Public void lookForJimmi()(
+     If (isTouching(Jimmi.class))
+    {
+     RemoveTouching(Jimmi.class);
+    }
+
     }
 
