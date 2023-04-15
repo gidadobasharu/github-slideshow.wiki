@@ -48,5 +48,11 @@
      RemoveTouching(Lexy.class);
     }
 
+{Public void lookforLilah()(
+     If (isTouching(Lilah.class))
+    {
+     RemoveTouching(Lilah.class);
+    }
+
     }
 
