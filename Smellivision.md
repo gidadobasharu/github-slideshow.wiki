@@ -42,4 +42,11 @@
     }
 
     }
+{Public void lookforLexy()(
+     If (isTouching(Lexy.class))
+    {
+     RemoveTouching(Lexy.class);
+    }
+
+    }
 
