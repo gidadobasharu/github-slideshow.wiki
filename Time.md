@@ -1,0 +1,1 @@
+We all came to the understanding that I never needed to come back into the facility but we never came to the understanding that it takes time for us to really adjust our routine to what it is supposed to be. The natural that should happen is just that, taking the time we need to take is the full amount allotted. 
