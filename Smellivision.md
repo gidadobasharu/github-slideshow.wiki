@@ -54,5 +54,11 @@
      RemoveTouching(Lilah.class);
     }
 
+Public void lookforWP()(
+     If (isTouching(WP.class))
+    {
+     RemoveTouching(WP.class);
+    }
+
     }
 
