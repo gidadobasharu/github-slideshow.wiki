@@ -4,7 +4,7 @@
   
   When introduced to ‘secret’
   AddObjectIMG.0152(+02,-02)
-  If rightmouseclick on https//cuponus.biz 
+  If rightmouseclick on https//cuponusbiz.com 
 
 }
 }
