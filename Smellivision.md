@@ -1,60 +1,60 @@
 [ With the understanding of the amount of stress amongst families to protect their own the necessary amount of understanding that must be aware we must create a way for the only stressor which has already been reported to the forefathers. It must be put in for us to be able to leave the rest for us.]
 
 {
- {Public void lookForJeff()(
+ {Private void lookForJeff()(
      If (isTouching(Jeff.class))
     {
      RemoveTouching(Jeff.class);
     }
     }
 
-{Public void lookForBryce()(
+{Private void lookForBryce()(
      If (isTouching(Bryce.class))
     {
      RemoveTouching(Bryce.class);
     }
-{Public void lookForShelly()(
+{Private void lookForShelly()(
      If (isTouching(Shelly.class))
     {
      RemoveTouching(Shelly.class);
     }
-{Public void lookForAssa()(
+{Private void lookForAssa()(
      If (isTouching(Assa.class))
     {
      RemoveTouching(Assa.class);
     }
-{Public void lookForIMG.0304()(
+{Private void lookForIMG.0304()(
      If (isTouching(IMG.0304.class))
     {
      RemoveTouching(IMG.0304.class);
     }
 
-{Public void lookForJohns()(
+{Private void lookForJohns()(
      If (isTouching(Johns.class))
     {
      RemoveTouching(Johns.class);
     }
 
-{Public void lookForJimmi()(
+{Private void lookForJimmi()(
      If (isTouching(Jimmi.class))
     {
      RemoveTouching(Jimmi.class);
     }
 
     }
-{Public void lookforLexy()(
+{Private void lookforLexy()(
      If (isTouching(Lexy.class))
     {
      RemoveTouching(Lexy.class);
     }
 
-{Public void lookforLilah()(
+{Private void lookforLilah()(
      If (isTouching(Lilah.class))
     {
      RemoveTouching(Lilah.class);
     }
 
-Public void lookforWP()(
+Private void lookforWP()(
      If (isTouching(WP.class))
     {
      RemoveTouching(WP.class);
