@@ -3,8 +3,6 @@
 Private void addObject(LOVE,+2,-2)
  If right mouse click insert.sound bit (E Calder Way) 
 
-Private void addObject(LOVE,36,38)
-
 Private void addObject(LOVE,40,-81)
 
 Private void addObject(LOVE,34,84)
