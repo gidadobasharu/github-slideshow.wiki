@@ -60,5 +60,11 @@ Private void lookforWP()(
      RemoveTouching(WP.class);
     }
 
+{Private void lookForJudge()(
+     If (isTouching(Judge.class))
+    {
+     RemoveTouching(Judge.class);
+    }
+
     }
 
