@@ -4,6 +4,7 @@
 
 M’   insert greenfoot image (IMG.0288) if ‘God’ ‘rccg’ ‘tithe’ when introduced to ‘ insert sound bite ‘into’ ‘Alayna’ ‘kitchen’ ‘Lauren’ ‘Shelly’ ‘Hanna’ ‘Kevwe’ ‘Lexy’ ‘Abi’ ‘Ese’ and ‘Abiba’ ‘Kaden’ ‘Alex’ ‘Bryce’ ‘Assa’ ‘Concertta’ Last name_Akindoju_Makanjuola_Sonola }
 
+M’   insert greenfoot image (IMG.3590) if ‘need’
 
 [When introduced to anything]
 
