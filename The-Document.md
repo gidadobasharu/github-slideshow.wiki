@@ -253,7 +253,7 @@ GEM
     yell (2.2.0)
 
 PLATFORMS
-  ruby
+  nokogirl
 
 DEPENDENCIES
   github-pages (>= 201)
