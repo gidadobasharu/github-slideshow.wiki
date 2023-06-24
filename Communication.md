@@ -5,6 +5,7 @@ Private void addObject(LOVE,+2,-2)
 
 Private void addObject(LOVE,40,-81)
 
+Private void addObject(LOVE,47,122.2)
 Private void addObject(LOVE,34.17, 84.43)
 
 
